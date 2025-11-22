@@ -204,42 +204,42 @@ def chat():
             # Only if Ollama is available (not on cloud platforms like Render)
             if OLLAMA_AVAILABLE:
                 try:
-                # Only use last few messages for faster processing
-                recent_messages = conversation_history[-4:] if len(conversation_history) > 4 else conversation_history
-                
-                # Convert to Ollama format
-                ollama_messages = []
-                for msg in recent_messages:
-                    if msg['role'] != 'system':
-                        ollama_messages.append({
-                            'role': msg['role'],
-                            'content': msg['content']
-                        })
-                
-                # Include system prompt context
-                system_msg = conversation_history[0] if conversation_history and conversation_history[0]['role'] == 'system' else None
-                
-                if system_msg:
-                    # Add system context at the start
-                    full_messages = [system_msg] + ollama_messages
-                else:
-                    full_messages = ollama_messages
-                
-                # Optimize for speed: lower tokens, faster model settings
-                response = ollama.chat(
-                    model=OLLAMA_MODEL,
-                    messages=full_messages,
-                    options={
-                        'temperature': 0.5,  # Lower for faster, more focused responses
-                        'num_predict': 300,  # Reduced tokens for speed
-                        'top_p': 0.9,
-                        'repeat_penalty': 1.1
-                    }
-                )
-                
-                assistant_message = response['message']['content']
-                print(f"✅ Response from Ollama ({OLLAMA_MODEL})")
-                
+                    # Only use last few messages for faster processing
+                    recent_messages = conversation_history[-4:] if len(conversation_history) > 4 else conversation_history
+                    
+                    # Convert to Ollama format
+                    ollama_messages = []
+                    for msg in recent_messages:
+                        if msg['role'] != 'system':
+                            ollama_messages.append({
+                                'role': msg['role'],
+                                'content': msg['content']
+                            })
+                    
+                    # Include system prompt context
+                    system_msg = conversation_history[0] if conversation_history and conversation_history[0]['role'] == 'system' else None
+                    
+                    if system_msg:
+                        # Add system context at the start
+                        full_messages = [system_msg] + ollama_messages
+                    else:
+                        full_messages = ollama_messages
+                    
+                    # Optimize for speed: lower tokens, faster model settings
+                    response = ollama.chat(
+                        model=OLLAMA_MODEL,
+                        messages=full_messages,
+                        options={
+                            'temperature': 0.5,  # Lower for faster, more focused responses
+                            'num_predict': 300,  # Reduced tokens for speed
+                            'top_p': 0.9,
+                            'repeat_penalty': 1.1
+                        }
+                    )
+                    
+                    assistant_message = response['message']['content']
+                    print(f"✅ Response from Ollama ({OLLAMA_MODEL})")
+                    
                 except Exception as ollama_error:
                     # If Ollama fails, use knowledge base fallback
                     error_str = str(ollama_error)

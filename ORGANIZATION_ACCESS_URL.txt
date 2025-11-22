@@ -1,0 +1,46 @@
+═══════════════════════════════════════════════════════════
+  PROSONIC CHATBOT - ORGANIZATION ACCESS
+═══════════════════════════════════════════════════════════
+
+Your chatbot is now accessible to everyone in your organization!
+
+SHARE THIS URL WITH YOUR ORGANIZATION:
+http://192.168.1.13:5000
+
+═══════════════════════════════════════════════════════════
+
+HOW TO ACCESS:
+1. Make sure you're on the SAME WiFi/Network
+2. Open any web browser (Chrome, Edge, Firefox, Safari)
+3. Type: http://192.168.1.13:5000
+4. Press Enter
+5. Chatbot opens! ✅
+
+═══════════════════════════════════════════════════════════
+
+IMPORTANT NOTES:
+✅ Works on any device (PC, laptop, mobile, tablet)
+✅ No installation needed - just open in browser
+✅ All employees can use it simultaneously
+✅ Keep the chatbot running on your PC (don't close the window)
+
+═══════════════════════════════════════════════════════════
+
+WHAT EMPLOYEES CAN ASK:
+- Office procedures and schedules
+- Product information and specifications
+- Technical troubleshooting help
+- Service ticket procedures
+- MD reporting schedules
+- And much more!
+
+═══════════════════════════════════════════════════════════
+
+TROUBLESHOOTING:
+If someone can't access:
+1. Check they're on the same WiFi/network
+2. Verify the chatbot is running (check your PC)
+3. Try accessing from your own PC first: http://192.168.1.13:5000
+
+═══════════════════════════════════════════════════════════
+
