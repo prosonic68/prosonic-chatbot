@@ -1,0 +1,33 @@
+========================================
+PROSONIC CHATBOT - URL FOR MANAGING DIRECTOR
+========================================
+
+Your chatbot is now running on your local network!
+
+SHARE THIS URL WITH YOUR MD:
+http://192.168.1.13:5000
+
+========================================
+IMPORTANT NOTES:
+========================================
+
+1. Your MD must be on the SAME NETWORK (same WiFi/office network) as you
+
+2. Keep this window/terminal OPEN - the chatbot stops if you close it
+
+3. If your MD can't access:
+   - Make sure both PCs are on the same network
+   - Check Windows Firewall allows port 5000
+   - Try accessing from your own PC first: http://192.168.1.13:5000
+
+4. To stop the chatbot:
+   - Press Ctrl+C in the terminal where it's running
+
+========================================
+LOCAL ACCESS (on your PC):
+http://localhost:5000
+
+NETWORK ACCESS (for your MD):
+http://192.168.1.13:5000
+========================================
+
