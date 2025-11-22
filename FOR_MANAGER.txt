@@ -1,0 +1,36 @@
+═══════════════════════════════════════════════════════════
+  PROSONIC CHATBOT - URL FOR YOUR MANAGER
+═══════════════════════════════════════════════════════════
+
+YOUR NETWORK URL:
+
+    http://192.168.1.13:5000
+
+═══════════════════════════════════════════════════════════
+
+HOW TO START:
+
+1. Double-click: START_FOR_MANAGER.bat
+2. Wait for it to start
+3. Share the URL shown above with your manager
+
+═══════════════════════════════════════════════════════════
+
+YOUR MANAGER SHOULD:
+
+1. Make sure they're on SAME WiFi/network as you
+2. Open any web browser
+3. Type: http://192.168.1.13:5000
+4. Press Enter
+5. Chatbot opens! ✅
+
+═══════════════════════════════════════════════════════════
+
+IMPORTANT:
+
+- Keep the chatbot window OPEN (don't close it)
+- Manager must be on same network
+- One-time firewall setup may be needed (see SIMPLE_MANAGER_SETUP.md)
+
+═══════════════════════════════════════════════════════════
+

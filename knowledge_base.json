@@ -1,0 +1,414 @@
+{
+  "company_info": {
+    "name": "Prosonic Technologies Pvt. Ltd.",
+    "description": "An Indian CCTV & security solutions brand based in Pune, Maharashtra, providing CCTV cameras (IP, Analog, WiFi), DVRs & NVRs, POE switches, power supplies, smart security products, video management solutions, installation & support, and corporate & industrial security projects. Business goal: To establish Prosonic as a leading CCTV brand in India with ₹100 Cr revenue target.",
+    "location": "Pune, Maharashtra, India",
+    "website": "prosonic.co.in",
+    "sales_channels": ["Website (prosonic.co.in)", "Flipkart", "Corporate projects", "Dealers / Distributors"],
+    "focus_markets": ["Pune", "Mumbai", "Maharashtra", "Pan-India expansion"]
+  },
+  "questions_and_answers": [
+    {
+      "question": "What is Prosonic?",
+      "answer": "Prosonic Technologies Pvt. Ltd. is an Indian CCTV & security solutions brand based in Pune, Maharashtra. We provide CCTV cameras (IP, Analog, WiFi), DVRs & NVRs, POE switches, power supplies, smart security products, video management solutions, installation & support, and corporate & industrial security projects. Our goal is to establish Prosonic as a leading CCTV brand in India with ₹100 Cr revenue target."
+    },
+    {
+      "question": "Is Prosonic an Indian brand?",
+      "answer": "Yes, Prosonic is an Indian CCTV & security brand based in Pune, Maharashtra."
+    },
+    {
+      "question": "What products does Prosonic offer?",
+      "answer": "Prosonic offers: CCTV Cameras (IP, Analog, WiFi), DVRs & NVRs, POE Switches, Power Supplies, Smart Security Products, Video Management Solutions, Hard Disks, and Networking & Accessories (LAN Cables, CCTV Connectors, Junction Boxes, HDMI cables, Bare copper cables)."
+    },
+    {
+      "question": "What resolutions do Prosonic IP cameras support?",
+      "answer": "Prosonic IP cameras support resolutions: 2MP, 4MP, 5MP, and 8MP (4K)."
+    },
+    {
+      "question": "What sensor types are used in Prosonic IP cameras?",
+      "answer": "Prosonic IP cameras use CMOS or Starvis Sensor types."
+    },
+    {
+      "question": "What lens options are available in Prosonic IP cameras?",
+      "answer": "Prosonic IP cameras come with 2.8mm, 3.6mm, or Motorized Vari-focal lens options."
+    },
+    {
+      "question": "What is the night vision range of Prosonic IP cameras?",
+      "answer": "Prosonic IP cameras feature Smart IR night vision up to 30-80 meters using IR LEDs, EXIR LEDs, or Color Vision (Warm Light LEDs)."
+    },
+    {
+      "question": "What video compression formats do Prosonic cameras support?",
+      "answer": "Prosonic cameras support H.265, H.265+, and H.264 video compression formats."
+    },
+    {
+      "question": "Do Prosonic products support Onvif?",
+      "answer": "Yes, Prosonic IP cameras and NVRs support ONVIF protocol for device discovery and integration."
+    },
+    {
+      "question": "What features are available in Prosonic IP cameras?",
+      "answer": "Prosonic IP cameras include: Motion Detection, Human Detection, AI Features (Line Crossing, Intrusion Alert depending on model), WDR / BLC / HLC, and IP66 Body."
+    },
+    {
+      "question": "What resolutions do Prosonic Analog cameras support?",
+      "answer": "Prosonic Analog cameras (AHD/TVI/CVI/CVBS) support 2MP and 5MP resolutions."
+    },
+    {
+      "question": "What is the power requirement for Prosonic Analog cameras?",
+      "answer": "Prosonic Analog cameras require 12V power supply."
+    },
+    {
+      "question": "What is the IR range of Prosonic Analog cameras?",
+      "answer": "Prosonic Analog cameras have IR range of 20-30 meters."
+    },
+    {
+      "question": "What resolutions do Prosonic WiFi cameras support?",
+      "answer": "Prosonic WiFi cameras support 2MP to 4MP resolutions."
+    },
+    {
+      "question": "What features do Prosonic WiFi cameras have?",
+      "answer": "Prosonic WiFi cameras feature: Cloud-based viewing, WiFi 2.4GHz, Two-way audio, SD card storage, and Mobile app support."
+    },
+    {
+      "question": "What NVR channels does Prosonic offer?",
+      "answer": "Prosonic offers NVRs with 4, 8, 16, and 32 channels."
+    },
+    {
+      "question": "What compression does Prosonic NVR support?",
+      "answer": "Prosonic NVRs support H.265+, H.265, and H.264 compression."
+    },
+    {
+      "question": "How many hard drives can Prosonic NVR support?",
+      "answer": "Prosonic NVRs support up to 1, 2, or 4 SATA HDD depending on the model."
+    },
+    {
+      "question": "Do Prosonic NVRs have built-in POE?",
+      "answer": "Yes, Prosonic offers POE models with built-in 4, 8, or 16 port POE."
+    },
+    {
+      "question": "What video outputs do Prosonic NVRs have?",
+      "answer": "Prosonic NVRs have HDMI and VGA video outputs."
+    },
+    {
+      "question": "What DVR channels does Prosonic offer?",
+      "answer": "Prosonic offers DVRs with 4, 8, and 16 channels."
+    },
+    {
+      "question": "What camera types do Prosonic DVRs support?",
+      "answer": "Prosonic DVRs support AHD, TVI, CVI, CVBS, and IP Hybrid cameras."
+    },
+    {
+      "question": "What POE switch models does Prosonic offer?",
+      "answer": "Prosonic offers 4-Port POE Switch (65W), 8-Port POE Switch (120W), 16-Port POE Switch (200-250W), and 24-Port POE Switch."
+    },
+    {
+      "question": "What POE standards do Prosonic switches support?",
+      "answer": "Prosonic POE switches support IEEE 802.3af (15.4W) and IEEE 802.3at (30W) standards."
+    },
+    {
+      "question": "What is the surge protection rating of Prosonic POE switches?",
+      "answer": "Prosonic POE switches have 4-6kV surge protection."
+    },
+    {
+      "question": "What CCTV power supplies does Prosonic offer?",
+      "answer": "Prosonic offers CCTV Power Supplies in 5A, 10A, 20A, and 30A with 4, 8, or 16 channels. Output is 12V DC with SMPS board inside, featuring overload & short circuit protection."
+    },
+    {
+      "question": "What hard disk capacities does Prosonic recommend?",
+      "answer": "Prosonic recommends Surveillance HDD in 1TB, 2TB, 4TB, and 6TB capacities for 24x7 heavy duty operation."
+    },
+    {
+      "question": "What mobile apps are compatible with Prosonic cameras?",
+      "answer": "Prosonic cameras are compatible with VMS, IMS Lite, XMEye, TSEye-type apps. Features include: Live view, Playback, Cloud P2P (Scan QR), Multi-screen view, and Push notifications."
+    },
+    {
+      "question": "Is cloud viewing free with Prosonic?",
+      "answer": "Yes, P2P cloud viewing is free with Prosonic products."
+    },
+    {
+      "question": "What features are available in Prosonic PC/Windows VMS software?",
+      "answer": "Prosonic VMS software includes: Live view, Playback, Multi-location viewing, Recording backup, E-map integration, Device management, and supports NVR/DVR/IP cameras."
+    },
+    {
+      "question": "What streaming protocols do Prosonic cameras support?",
+      "answer": "Prosonic cameras support RTSP (for IP camera streaming), ONVIF (for device discovery & integration), and P2P (Cloud-based remote viewing)."
+    },
+    {
+      "question": "What are the installation requirements for Prosonic Indoor cameras?",
+      "answer": "For Prosonic Indoor cameras: 12V power, LAN cable or WiFi, and DVR/NVR channel mapping."
+    },
+    {
+      "question": "What are the installation requirements for Prosonic IP cameras?",
+      "answer": "For Prosonic IP cameras: POE Switch or 12V Adapter, Direct LAN connection, Camera must be activated (password), and Set IP range to match NVR."
+    },
+    {
+      "question": "Why is there no video but sound visible in IMS Lite?",
+      "answer": "This is usually an H.265 decoder missing issue. Solutions: Install VS/P complete codec pack, Change stream type from Main Stream → Sub Stream, or Update GPU driver."
+    },
+    {
+      "question": "Why is my camera not showing in the NVR?",
+      "answer": "Check: LAN cable connection, Camera IP mismatch (ensure IP range matches), Add via ONVIF, Reset camera & re-add, and Check POE power output."
+    },
+    {
+      "question": "Why is my WiFi camera not connecting?",
+      "answer": "Troubleshooting steps: Keep camera near router, Router must be 2.4GHz, Reset device, and Check app QR scan."
+    },
+    {
+      "question": "Why is my DVR/NVR not recording?",
+      "answer": "Check: HDD not detected, Format HDD, HDD power cable loose, and Enable schedule recording."
+    },
+    {
+      "question": "Why is night vision not working on my camera?",
+      "answer": "Troubleshooting: Check IR LED, Ensure no strong light in front, Lens cover plastic not removed, and Power insufficient."
+    },
+    {
+      "question": "What is an R Number Certificate for POE?",
+      "answer": "R Number Certificate is used for Import Compliance / Customs / Safety Testing. It defines: Model, POE power, and Safety rating."
+    },
+    {
+      "question": "Why is my IP camera rebooting continuously?",
+      "answer": "This is usually due to insufficient wattage from POE switch. Ensure the POE switch provides adequate power (IEEE 802.3af = 15.4W, IEEE 802.3at = 30W per port)."
+    },
+    {
+      "question": "Why is my video slow with POE switch?",
+      "answer": "Use a Gigabit uplink on your POE switch for faster video transmission."
+    },
+    {
+      "question": "Why is one POE port dead?",
+      "answer": "This is usually due to surge damage. Ensure proper surge protection (Prosonic switches have 4-6kV protection)."
+    },
+    {
+      "question": "What is BIS Certification for CCTV?",
+      "answer": "CCTV cameras require BIS CRS Certification. Lab tests include: Electrical safety, High temp test, Plastic strength test (up to 65°C), and Image quality assessment. BIS does NOT check: Chipset brand (China allowed) or detailed camera video quality."
+    },
+    {
+      "question": "Do you provide installation services?",
+      "answer": "Yes, Prosonic provides installation services in selected cities through partners."
+    },
+    {
+      "question": "Do you provide bulk supply to dealers?",
+      "answer": "Yes, Prosonic sells to dealers, integrators, and corporates. We provide bulk supply through various channels."
+    },
+    {
+      "question": "What is the cost to manufacture POE PCB?",
+      "answer": "POE PCBs cost approximately ₹120-200 to manufacture. Vendors provide 4 Port POE board at this making cost, including QA testing and Power module testing."
+    },
+    {
+      "question": "What are Prosonic's sales channels?",
+      "answer": "Prosonic sales channels include: Website (prosonic.co.in), Flipkart, Corporate projects, and Dealers / Distributors."
+    },
+    {
+      "question": "What are Prosonic's focus markets?",
+      "answer": "Prosonic focuses on Pune, Mumbai, Maharashtra, with Pan-India expansion plans."
+    },
+    {
+      "question": "What time should tea be served in the office?",
+      "answer": "Tea should reach the office sharp at 9:15 AM and 2:30 PM."
+    },
+    {
+      "question": "What time should the service team leave the office?",
+      "answer": "The service team must leave the office before 9:30 AM."
+    },
+    {
+      "question": "When should tickets be created for service calls?",
+      "answer": "All tickets for today's service calls must be created before 10:00 AM."
+    },
+    {
+      "question": "When should yesterday's tickets be emailed to clients?",
+      "answer": "Yesterday's tickets must be emailed to clients before 10:30 AM. The email should include the feedback form, and ensure it is filled by clients."
+    },
+    {
+      "question": "When should service team tasks be planned for the next day?",
+      "answer": "Service team tasks for the next day should be designed/planned before 4:00 PM."
+    },
+    {
+      "question": "How often should service team status be reported to MD?",
+      "answer": "Service team status should be reported to the MD 3 times daily at: 11:00 AM, 1:00 PM, and 3:30 PM."
+    },
+    {
+      "question": "How quickly should repair materials be dispatched after approval?",
+      "answer": "Repair materials must be dispatched within 72 hours after approval."
+    },
+    {
+      "question": "What items need to be checked daily in the office?",
+      "answer": "Daily checking and monitoring required for: Fans, Bathroom lights, Fridge, All department windows, All office lights, EPABX system, Office lock & key safety, and Attendance machine."
+    },
+    {
+      "question": "What documentation tasks are included in the role?",
+      "answer": "Documentation tasks include: Preparing quotations, Challan creation, Handling inward/outward entries, Maintaining inventory (Stationery, Hand wash, Phenyl, Air fresheners, Cleaning items), and Accounts work as assigned by Monali."
+    },
+    {
+      "question": "When should materials be collected from store and purchase department?",
+      "answer": "Materials should be arranged and collected from store and purchase department between 4:00 PM and 6:00 PM."
+    },
+    {
+      "question": "How are Google Reviews from customers managed?",
+      "answer": "The role includes taking and managing Google Reviews from customers to ensure positive customer experience and feedback."
+    },
+    {
+      "question": "What are the daily deadlines I need to follow?",
+      "answer": "Daily deadlines: 9:15 AM - Tea service, 9:30 AM - Service team must leave, 10:00 AM - Create all service tickets, 10:30 AM - Email yesterday's tickets to clients, 11:00 AM - First MD status report, 1:00 PM - Second MD status report, 3:30 PM - Third MD status report, 4:00 PM - Plan next day's service tasks, 4:00-6:00 PM - Collect materials from store."
+    },
+    {
+      "question": "What network cable does Prosonic recommend?",
+      "answer": "Prosonic recommends CAT6 LAN cables for network connections."
+    },
+    {
+      "question": "What accessories does Prosonic provide?",
+      "answer": "Prosonic provides accessories including: LAN Cables (CAT6), CCTV Connectors, PVC Junction Boxes, HDMI cables, and Bare copper cables."
+    },
+    {
+      "question": "What is Prosonic's business goal?",
+      "answer": "Prosonic's business goal is to establish as a leading CCTV brand in India with ₹100 Cr revenue target."
+    },
+    {
+      "question": "Where is Prosonic located?",
+      "answer": "Prosonic Technologies Pvt. Ltd. is based in Pune, Maharashtra, India."
+    },
+    {
+      "question": "What types of CCTV cameras does Prosonic offer?",
+      "answer": "Prosonic offers IP cameras, Analog AHD/TVI/CVI cameras, and WiFi Smart Cameras."
+    },
+    {
+      "question": "Are Prosonic IP cameras ONVIF supported?",
+      "answer": "Yes, Prosonic IP cameras support ONVIF and RTSP protocols."
+    },
+    {
+      "question": "What kind of NVRs does Prosonic sell?",
+      "answer": "Prosonic sells 4/8/16/32 channel NVRs with H.265 compression, POE variants, and HDMI/VGA output."
+    },
+    {
+      "question": "What is required to install an IP camera?",
+      "answer": "To install a Prosonic IP camera, you need: A POE switch or 12V adapter, LAN cable, correct IP range, and activation password."
+    },
+    {
+      "question": "Why is my camera not showing in NVR?",
+      "answer": "Common causes: IP mismatch (ensure same network), LAN cable failure, power issue (check POE/power supply), wrong ONVIF port, or device not activated. Check LAN cable, verify IP addresses match NVR range, add via ONVIF, reset camera and re-add if needed."
+    },
+    {
+      "question": "Why do I see sound but no video in IMS Lite?",
+      "answer": "This is an H.265 decoder missing issue. Solutions: Install VS/P complete codec pack, change stream to sub-stream (Main Stream → Sub Stream), or update GPU driver."
+    },
+    {
+      "question": "Which app supports Prosonic cameras?",
+      "answer": "Prosonic cameras are supported by apps similar to VMS/IMS Lite/XMEye/TSEye depending on the model. Features include live view, playback, cloud P2P, and notifications."
+    },
+    {
+      "question": "Do Prosonic cameras support cloud viewing?",
+      "answer": "Yes, Prosonic cameras support P2P cloud viewing which is available free of charge."
+    },
+    {
+      "question": "My camera switches off and on repeatedly. Why?",
+      "answer": "This is usually due to insufficient POE wattage (camera needs 8-12W per port) or faulty cable. Check: POE switch power budget, cable quality, and ensure adequate power supply."
+    },
+    {
+      "question": "Night vision not working on my camera?",
+      "answer": "Check: IR LEDs may be faulty, power may be too low, plastic lens cover not removed, or strong light in front of camera. Ensure adequate power supply and remove lens cover."
+    },
+    {
+      "question": "My DVR is not recording?",
+      "answer": "Troubleshooting steps: Check if HDD is detected, format HDD if needed, check SATA cable connections (may be loose), and ensure recording schedule is enabled."
+    },
+    {
+      "question": "Do you offer dealership rates?",
+      "answer": "Yes, Prosonic provides dealer and bulk pricing. Dealer margin ranges from 15-30% depending on category. Contact sales for dealer rates."
+    },
+    {
+      "question": "Do you support corporate and industrial CCTV projects?",
+      "answer": "Yes, Prosonic handles enterprise-level installations including corporate and industrial CCTV projects with comprehensive support and installation services."
+    },
+    {
+      "question": "What is the dealer margin for Prosonic products?",
+      "answer": "Prosonic dealer margin ranges from 15-30% depending on product category. Focus on quality, support, warranty, and fast replacement as key selling points."
+    },
+    {
+      "question": "What cable should I use for IP camera long distance?",
+      "answer": "For IP cameras over long distance, use Cat6 cable to ensure stable connection and proper signal transmission."
+    },
+    {
+      "question": "What cable should I use for analog cameras?",
+      "answer": "For analog cameras, use good quality coaxial cable. RG59 is recommended for best performance."
+    },
+    {
+      "question": "What power supply should I use for analog cameras long runs?",
+      "answer": "For analog cameras with long runs, recommend 12V 2A power supply. Use metal body PSU for stability and avoid overloading channels."
+    },
+    {
+      "question": "What WiFi requirements do Prosonic WiFi cameras need?",
+      "answer": "Prosonic WiFi cameras require 2.4GHz WiFi. Keep camera within 15-20 meters of router for best connection. Router must support 2.4GHz frequency."
+    },
+    {
+      "question": "For IP systems, should I use DVR or NVR?",
+      "answer": "For IP systems, use NVR (Network Video Recorder). For Analog systems, use DVR (Digital Video Recorder). Hybrid DVR supports both analog + IP cameras."
+    },
+    {
+      "question": "How do I check POE switch total power budget?",
+      "answer": "Check POE switch total power budget in specifications. One IP camera typically uses 8-12W. Ensure switch provides adequate total wattage for all cameras. Use Gigabit uplinks to prevent lag."
+    },
+    {
+      "question": "What is the recommended camera mounting height?",
+      "answer": "Recommended camera mounting height is 9-12 feet. Use Dome cameras for indoor and Bullet cameras for outdoor. Use junction box for waterproofing."
+    },
+    {
+      "question": "How should I set up network for cameras and NVR?",
+      "answer": "Keep cameras and NVR on same IP range. Assign static IPs for reliability. Avoid cheap non-gigabit switches. Ensure proper IP addressing and subnet configuration."
+    },
+    {
+      "question": "How do I set up mobile app for Prosonic cameras?",
+      "answer": "Mobile app setup steps: 1. Open app (VMS/IMS Lite/XMEye), 2. Add device → Scan QR Code, 3. Enter device password, 4. Rename and save, 5. Enable notifications."
+    },
+    {
+      "question": "What is Prosonic dealer support process?",
+      "answer": "Prosonic dealer support has 3 levels: First level - Basic troubleshooting, Second level - Remote login assistance, Third level - Replacement if required. Response time: General support - Same day, Replacement - 2-5 working days."
+    },
+    {
+      "question": "What is Prosonic warranty policy?",
+      "answer": "Prosonic provides standard 1-year warranty covering manufacturing defects. Not covered: Water damage, Burn due to wrong power supply, Physical damage."
+    },
+    {
+      "question": "IP camera not showing on NVR - troubleshooting steps?",
+      "answer": "Troubleshooting flowchart: 1. Check Power (Yes → Step 2, No → Fix POE/power supply), 2. Check LAN Cable (OK → Step 3, Not OK → Replace cable), 3. Check IP Address (Same network? Yes → Step 4, No → Assign proper IP), 4. Add via ONVIF (Working → Done, Not working → Step 5), 5. Reset Camera (Reset → Re-add → Done)."
+    },
+    {
+      "question": "No video in IMS Lite blank screen - how to fix?",
+      "answer": "Troubleshooting: 1. Check stream - Sub-stream visible? Yes → Codec issue in main stream, No → Check camera. 2. Install codec pack → restart VMS, 3. Update GPU driver, 4. Change H.265 → H.264. Working → Done."
+    },
+    {
+      "question": "WiFi camera not connecting - troubleshooting steps?",
+      "answer": "Troubleshooting flowchart: 1. Check WiFi (2.4GHz required), 2. Reset camera, 3. Try AP mode setup, 4. Move closer to router, 5. Check password, 6. Router MAC filtering off, 7. Add manually. Working → Done."
+    },
+    {
+      "question": "DVR not recording - troubleshooting steps?",
+      "answer": "Troubleshooting flowchart: 1. HDD detected? Yes → Step 2, No → Check power/SATA cable, 2. HDD formatted? Yes → Step 3, No → Format HDD, 3. Recording schedule? On → Done, Off → Enable schedule."
+    },
+    {
+      "question": "What are customer chatbot intents for Prosonic?",
+      "answer": "Prosonic chatbot recognizes these intents: product_info (product details), pricing (price or dealer rate), installation_help (installation guidance), troubleshooting (problem reports), warranty (warranty questions), app_support (mobile app help), business_inquiry (dealership/corporate queries)."
+    },
+    {
+      "question": "What product entities does Prosonic chatbot recognize?",
+      "answer": "Product entities: IP Camera, Analog Camera, WiFi Camera, NVR, DVR, POE Switch, Power Supply, Junction Box, LAN Cable. Technical entities: ONVIF, RTSP, H.265, H.264, POE power (af/at), Static IP, QR Code, HDD/SATA."
+    },
+    {
+      "question": "What issue entities can Prosonic chatbot help with?",
+      "answer": "Issue entities recognized: No Video, No Recording, No Night Vision, Network Issue, App Issue, Rebooting, IP Conflict. The chatbot can help troubleshoot all these issues."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Prosonic Company Overview",
+      "answer": "Prosonic Technologies Pvt. Ltd. is an Indian CCTV & security solutions brand based in Pune, Maharashtra. We provide comprehensive security solutions including CCTV cameras, recording systems, network equipment, and professional installation services. Our goal is to establish Prosonic as a leading CCTV brand in India with ₹100 Cr revenue target."
+    },
+    {
+      "question": "Office & Service Coordination - Daily Schedule",
+      "answer": "Daily schedule: 9:15 AM - Tea service, 9:30 AM - Service team departure, 10:00 AM - Create service tickets, 10:30 AM - Email client tickets, 11:00 AM / 1:00 PM / 3:30 PM - MD status reports, 4:00 PM - Plan next day tasks, 4:00-6:00 PM - Material collection."
+    }
+  ],
+  "contacts": {
+    "hr": "Contact Monali for accounts work",
+    "management": "MD (status reports at 11 AM, 1 PM, 3:30 PM)",
+    "service_coordination": "Service Team Coordinator",
+    "ap_sir": "AP Sir (for guidance on communication skills, service team management, quotations, and engineer grievances)",
+    "website": "prosonic.co.in",
+    "sales": "Available through website, Flipkart, dealers, and corporate projects"
+  }
+}

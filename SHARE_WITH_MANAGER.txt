@@ -1,0 +1,23 @@
+═══════════════════════════════════════════════════════════
+  PROSONIC CHATBOT - URL FOR YOUR MANAGER
+═══════════════════════════════════════════════════════════
+
+To access the chatbot, open this URL in your web browser:
+
+    http://YOUR_IP_ADDRESS:5000
+
+Replace YOUR_IP_ADDRESS with the IP shown when you run:
+    get_network_url.bat
+
+EXAMPLE:
+    http://192.168.1.100:5000
+
+═══════════════════════════════════════════════════════════
+
+IMPORTANT:
+✅ You must be on the same WiFi/network
+✅ The chatbot must be running on my PC
+✅ Open in any web browser (Chrome, Edge, Firefox)
+
+═══════════════════════════════════════════════════════════
+
