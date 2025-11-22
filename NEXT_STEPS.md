@@ -5,7 +5,7 @@
 Create a file named `.env` in this folder and add this content:
 
 ```
-OPENAI_API_KEY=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
+OPENAI_API_KEY=your-api-key-here
 PORT=5000
 ```
 
