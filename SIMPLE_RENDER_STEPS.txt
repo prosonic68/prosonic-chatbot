@@ -1,0 +1,62 @@
+═══════════════════════════════════════════════════════════
+  SIMPLE STEPS TO DEPLOY ON RENDER
+═══════════════════════════════════════════════════════════
+
+STEP 1: PUSH TO GITHUB (5 minutes)
+───────────────────────────────────────────────────────────
+
+1. Go to: https://github.com/new
+2. Create repository: prosonic-chatbot
+3. DO NOT add README or .gitignore
+4. Click "Create repository"
+5. Copy the commands GitHub shows
+6. Run in your terminal:
+
+   git remote add origin https://github.com/YOUR_USERNAME/prosonic-chatbot.git
+   git branch -M main
+   git push -u origin main
+
+   (Replace YOUR_USERNAME with your GitHub username)
+
+═══════════════════════════════════════════════════════════
+
+STEP 2: SIGN UP FOR RENDER (2 minutes)
+───────────────────────────────────────────────────────────
+
+1. Go to: https://render.com
+2. Click "Get Started for Free"
+3. Click "Sign up with GitHub"
+4. Authorize Render
+5. Verify email
+
+═══════════════════════════════════════════════════════════
+
+STEP 3: DEPLOY (5 minutes)
+───────────────────────────────────────────────────────────
+
+1. Go to: https://dashboard.render.com
+2. Click "New +" button
+3. Select "Blueprint"
+4. Select your repository: prosonic-chatbot
+5. Click "Apply"
+6. Wait 2-5 minutes
+7. Get your URL: https://prosonic-chatbot.onrender.com
+
+═══════════════════════════════════════════════════════════
+
+STEP 4: SHARE WITH ORGANIZATION
+───────────────────────────────────────────────────────────
+
+Share this URL:
+https://prosonic-chatbot.onrender.com
+
+Works from anywhere in the world!
+No firewall needed!
+Works on PC, mobile, tablet!
+
+═══════════════════════════════════════════════════════════
+
+DONE! Your chatbot is live! 🎉
+
+═══════════════════════════════════════════════════════════
+
