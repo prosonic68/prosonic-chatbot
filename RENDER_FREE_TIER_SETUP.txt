@@ -1,0 +1,55 @@
+═══════════════════════════════════════════════════════════
+  RENDER FREE TIER - CORRECT SETTINGS
+═══════════════════════════════════════════════════════════
+
+You're on the Render setup page. Here's what to fill:
+
+═══════════════════════════════════════════════════════════
+REQUIRED FIELDS:
+═══════════════════════════════════════════════════════════
+
+1. NAME:
+   prosonic-chatbot
+
+2. REGION:
+   Choose closest to you (Singapore, Mumbai, etc.)
+
+3. BRANCH:
+   main
+
+4. ROOT DIRECTORY:
+   (Leave empty - don't fill anything)
+
+5. BUILD COMMAND:
+   pip install -r requirements.txt
+
+6. START COMMAND: ⭐ IMPORTANT!
+   gunicorn app:app --config gunicorn_config.py
+
+   (Replace the default command with this!)
+
+7. INSTANCE TYPE:
+   Select "Free" ⭐
+
+═══════════════════════════════════════════════════════════
+ENVIRONMENT VARIABLES (Optional but recommended):
+═══════════════════════════════════════════════════════════
+
+Click "Advanced" → "Environment" → "Add Environment Variable"
+
+Add these:
+- PYTHON_VERSION = 3.13.0
+- PORT = 5000
+- DEBUG = false
+
+═══════════════════════════════════════════════════════════
+THEN CLICK:
+═══════════════════════════════════════════════════════════
+
+"Create Web Service" button
+
+Wait 2-5 minutes for deployment!
+
+═══════════════════════════════════════════════════════════
+
+

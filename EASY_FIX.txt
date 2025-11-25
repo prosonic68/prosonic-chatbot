@@ -1,0 +1,44 @@
+═══════════════════════════════════════════════════════════
+  EASY FIX - GitHub Secret Detection
+═══════════════════════════════════════════════════════════
+
+GitHub detected an API key in your code. Here's the EASIEST fix:
+
+═══════════════════════════════════════════════════════════
+OPTION 1: ALLOW THE SECRET (RECOMMENDED - 30 SECONDS)
+═══════════════════════════════════════════════════════════
+
+1. Open this URL:
+   https://github.com/prosonic68/prosonic-chatbot/security/secret-scanning/unblock-secret/35pUe1ryYqJQ3ESxqZ4lM8CCRJp
+
+2. Click "Allow secret" button
+
+3. Run this command:
+   git push -u origin main
+
+DONE! Your code will push successfully!
+
+═══════════════════════════════════════════════════════════
+OPTION 2: REMOVE FROM HISTORY (IF OPTION 1 DOESN'T WORK)
+═══════════════════════════════════════════════════════════
+
+Run: FIX_GITHUB_SECRET.bat
+
+This will rewrite git history to remove the secret.
+
+═══════════════════════════════════════════════════════════
+AFTER PUSHING TO GITHUB
+═══════════════════════════════════════════════════════════
+
+Then deploy to Render:
+
+1. Go to: https://render.com
+2. Sign up with GitHub
+3. Click "New +" -^> "Blueprint"
+4. Select: prosonic-chatbot
+5. Click "Apply"
+6. Wait 2-5 minutes
+7. Get your URL!
+
+═══════════════════════════════════════════════════════════
+

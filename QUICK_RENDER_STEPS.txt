@@ -1,0 +1,61 @@
+═══════════════════════════════════════════════════════════
+  DEPLOY ON RENDER - QUICK STEPS
+═══════════════════════════════════════════════════════════
+
+Your code is on GitHub! Now deploy on Render:
+
+═══════════════════════════════════════════════════════════
+STEP 1: SIGN UP (2 minutes)
+═══════════════════════════════════════════════════════════
+
+1. Go to: https://render.com
+   (I've opened this for you!)
+
+2. Click "Get Started for Free"
+
+3. Click "Sign up with GitHub" ⭐
+
+4. Authorize Render
+
+5. Verify email
+
+═══════════════════════════════════════════════════════════
+STEP 2: DEPLOY (5 minutes)
+═══════════════════════════════════════════════════════════
+
+1. Go to: https://dashboard.render.com
+   (I've opened this for you!)
+
+2. Click "New +" button (top right)
+
+3. Select "Blueprint"
+
+4. Find and click: prosonic-chatbot
+
+5. Click "Apply"
+
+6. Wait 2-5 minutes
+
+7. DONE! Get your URL: https://prosonic-chatbot.onrender.com
+
+═══════════════════════════════════════════════════════════
+STEP 3: SHARE WITH ORGANIZATION
+═══════════════════════════════════════════════════════════
+
+Share this URL:
+https://prosonic-chatbot.onrender.com
+
+Works from anywhere in the world!
+No firewall needed!
+
+═══════════════════════════════════════════════════════════
+THAT'S IT! 🎉
+═══════════════════════════════════════════════════════════
+
+Total time: ~5-10 minutes
+
+Your chatbot will be live and accessible from anywhere!
+
+═══════════════════════════════════════════════════════════
+
+
